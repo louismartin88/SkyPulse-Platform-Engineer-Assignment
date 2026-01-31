@@ -1,0 +1,5 @@
+services:
+  skypulse:
+    build: .
+    ports:
+      - "3000:3000"
